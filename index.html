@@ -1,24 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Discover the latest Nike shoes and sneakers. Shop online for high-quality Nike footwear with fast shipping and exclusive deals."
-    />
-    <meta
-      name="keywords"
-      content="Nike shoes, Nike sneakers, sports shoes, running shoes, buy Nike online, best Nike footwear"
-    />
-    <meta name="author" content="Nike Store Team" />
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loud | You can hear these shoes</title>
+<meta name="description" content="A shoe shop page where a lime green shoe works like a highlighter pen and colours in a letter from the neighbours as you scroll.">
+<link rel="icon" href="img/pen.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">LOUD</a>
+  <nav aria-label="Main"><a href="#make">Letter</a><a href="#menu">Shoes</a><a href="#about">Dog</a><a href="#find">Dark</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>You can</i></span> <span><i>hear it</i></span></h1>
+  <div class="mk" aria-hidden="true"></div><div class="big"><img src="img/shoe.webp" alt="A lime green running shoe" width="879" height="385"></div>
+  <div class="say"><p>Four shoes and two small things for people who are easy to find.</p><a class="btn" href="#menu">See the shoes</a></div>
+</div></section>
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <title>Buy the Best Nike Shoes Online | Nike Sneakers Store</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="pg"><rect x="50" y="10" width="500" height="580" rx="14"/></clipPath></defs><rect x="58" y="20" width="500" height="578" rx="14" fill="#14170a" opacity=".14"/><rect x="50" y="10" width="500" height="580" rx="14" fill="#fff"/><g clip-path="url(#pg)"><rect id="h0" x="80" y="52" width="10" height="42" rx="5" fill="#c6f500"/><rect id="h1" x="80" y="118" width="10" height="42" rx="5" fill="#c6f500"/><rect id="h2" x="80" y="184" width="10" height="42" rx="5" fill="#c6f500"/><rect id="h3" x="80" y="250" width="10" height="42" rx="5" fill="#c6f500"/><rect id="h4" x="80" y="316" width="10" height="42" rx="5" fill="#c6f500"/><rect id="h5" x="80" y="382" width="10" height="42" rx="5" fill="#c6f500"/><rect id="h6" x="80" y="448" width="10" height="42" rx="5" fill="#c6f500"/><rect id="h7" x="80" y="514" width="10" height="42" rx="5" fill="#c6f500"/><path id="al" d="M20 40L580 90L20 160L580 220L20 290L580 350L20 420L580 480L20 550L580 600" fill="none" stroke="#c6f500" stroke-width="92" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"/></g><g fill="#14170a" font-size="33"><text id="t0" x="88" y="85">Dear neighbour,</text><text id="t1" x="88" y="151">we love that you run.</text><text id="t2" x="88" y="217">We love it less at five</text><text id="t3" x="88" y="283">in the morning.</text><text id="t4" x="88" y="349">Your shoes are</text><text id="t5" x="88" y="415">very, very bright.</text><text id="t6" x="88" y="481">The dog thinks it is day.</text><text id="t7" x="88" y="547">Kind regards, flat 3</text></g><g id="pn"><image href="img/shoe.webp" x="-40" y="-104" width="260" height="112"/></g></svg></div>
+  <div><h2>A letter came</h2><ol id="steps">
+    <li><h3>Read it</h3><p>It is from flat 3. It is quite a nice letter.</p></li>
+    <li><h3>Mark the good part</h3><p>“We love that you run.” Thank you, flat 3.</p></li>
+    <li><h3>Mark the other part</h3><p>“Very, very bright.” Also thank you.</p></li>
+    <li><h3>Mark all of it</h3><p>It is all good. Put it on the fridge.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">All loud</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">The dog in flat 3</h2><p class="rise">The dog is called Biscuit. Biscuit is up at five now, and has started to run too.</p><p class="rise">We sent a very small pair. There was no letter this time.</p></div>
+  <div class="pic2 rise"><img src="img/s1.webp" alt="A sand, white and purple running shoe" width="582" height="480" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/s3.webp" alt="A bright blue trail shoe" width="522" height="407" loading="lazy"></div>
+  <div><h2 class="rise">Do they work in the dark?</h2><p class="rise">They are better in the dark. Cars slow down. Moths come. You will have friends.</p><p class="rise"><a class="btn" href="#menu">Get bright</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(20vw,320px)"><span style="--i:0">S</span><span style="--i:1">o</span><span style="--i:2">r</span><span style="--i:3">r</span><span style="--i:4">y</span></p><div class="wrap foot"><p>We are not sorry.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
